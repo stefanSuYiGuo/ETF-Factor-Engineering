@@ -1,0 +1,10 @@
+formation_date,starting_universe_count,eligible_universe_count,excluded_due_to_price_history_count,missing_pe_count,missing_roe_count,notes
+2024-06-30,49,47,2,1,0,GEV; SNDK
+2024-09-30,49,47,2,1,0,GEV; SNDK
+2024-12-31,49,47,2,1,0,GEV; SNDK
+2025-03-31,49,48,1,1,0,SNDK
+2025-06-30,49,48,1,1,0,SNDK
+2025-09-30,49,48,1,1,0,SNDK
+2025-12-31,49,48,1,1,0,SNDK
+2026-03-31,49,49,0,1,0,No price-history exclusions
+2026-06-30,49,49,0,0,0,No price-history exclusions

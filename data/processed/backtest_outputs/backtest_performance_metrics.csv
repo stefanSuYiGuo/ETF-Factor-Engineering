@@ -1,0 +1,15 @@
+metric,value,display_value
+Portfolio Total Return,0.8770100103179284,87.70%
+SPY Total Return,0.39649856732901356,39.65%
+Excess Return,0.4805114429889148,48.05%
+Portfolio Annualized Return,0.3734952465700372,37.35%
+SPY Annualized Return,0.18331510748198854,18.33%
+Portfolio Annualized Volatility,0.17020747741048345,17.02%
+SPY Annualized Volatility,0.16989301816862432,16.99%
+Max Drawdown,-0.1702565477954756,-17.03%
+Sharpe Ratio,2.1943527526072883,2.19
+Tracking Error,0.0929947558954046,9.30%
+Information Ratio,2.0450630495976876,2.05
+Correlation vs SPY,0.8504701873959456,0.85
+Beta vs SPY,0.8520443439636212,0.85
+Average Quarterly Turnover,0.39999999999999997,40.00%

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="source-markdown" content="portfolio_report_20260702_160824.md">
+  <meta name="source-md-sha256" content="7b0b71fe123bbb4e16482de99329502107729e994d36ebbfadb63e40ce72e0d4">
+  <title>Portfolio Factor Report</title>
+  <!-- source-markdown: portfolio_report_20260702_160824.md -->
+  <!-- source-md-sha256: 7b0b71fe123bbb4e16482de99329502107729e994d36ebbfadb63e40ce72e0d4 -->
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page-bg: #f3f5f7;
+      --card-bg: #ffffff;
+      --text: #17212b;
+      --muted: #5d6873;
+      --border: #d9dfe5;
+      --header-bg: #edf1f4;
+      --stripe-bg: #f8fafb;
+      --accent: #234a6f;
+      --shadow: 0 14px 38px rgba(25, 42, 58, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page-bg: #11161c;
+        --card-bg: #1b222a;
+        --text: #eef2f5;
+        --muted: #b5bec7;
+        --border: #39434d;
+        --header-bg: #27313b;
+        --stripe-bg: #202933;
+        --accent: #86b5dd;
+        --shadow: 0 14px 38px rgba(0, 0, 0, 0.30);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 42px 20px;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+    }
+    .report-card {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 62px);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    h1, h2, h3 {
+      color: var(--text);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+    h1 {
+      margin: 0 0 1.35rem;
+      padding-bottom: 1rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      border-bottom: 3px solid var(--accent);
+    }
+    h2 {
+      margin: 2.25rem 0 0.85rem;
+      font-size: clamp(1.35rem, 3vw, 1.7rem);
+    }
+    h3 { margin-top: 1.75rem; font-size: 1.16rem; }
+    p, li { max-width: 78ch; }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    hr {
+      margin: 2.4rem 0;
+      border: 0;
+      border-top: 1px solid var(--border);
+    }
+    .table-scroll {
+      width: 100%;
+      margin: 1.25rem 0 1.75rem;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+    table {
+      width: 100%;
+      min-width: 690px;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      padding: 0.72rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      white-space: nowrap;
+    }
+    th {
+      background: var(--header-bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    th:nth-child(2), td:nth-child(2) { text-align: left; }
+    tbody tr:nth-child(even) { background: var(--stripe-bg); }
+    tbody tr:last-child td { border-bottom: 0; }
+    em { color: var(--muted); }
+    @media (max-width: 640px) {
+      body { padding: 14px 8px; font-size: 15px; }
+      .report-card { padding: 24px 18px; border-radius: 10px; }
+    }
+    @media print {
+      :root { --page-bg: #fff; --card-bg: #fff; --text: #000; }
+      body { padding: 0; background: #fff; }
+      .report-card {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+      .table-scroll { overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <main class="report-card">
+<h1>Portfolio Factor Report — Risk and Trade-off Review</h1>
+<h2>Overview</h2>
+<p>This report focuses on the trade-offs embedded in the selected top-10 portfolio. The model combines Value, Momentum, Quality, and Low Volatility at 25% each.</p>
+<h2>Positive characteristics</h2>
+<ol>
+<li><strong>Defensive support:</strong> The portfolio-average Low Volatility score is <strong>0.57</strong>, the strongest of the four average factor scores.</li>
+<li><strong>Valuation support:</strong> The average Value score is <strong>0.35</strong>, with JPM (<strong>0.88</strong>), MS (<strong>0.75</strong>), and PG (<strong>0.71</strong>) providing the strongest Value signals.</li>
+<li><strong>High-quality anchors:</strong> AAPL, MA, and HD each have a Quality score of <strong>0.96</strong>.</li>
+</ol>
+<h2>Main trade-offs</h2>
+<ul>
+<li>The average Momentum score is <strong>-0.14</strong>, indicating that the selected portfolio contains several names with weak recent 12-minus-1 performance.</li>
+<li>AAPL ranks first despite a Value score of <strong>-0.25</strong>, showing that strong Quality and Momentum can offset less attractive valuation.</li>
+<li>MA and HD remain selected despite Momentum scores of <strong>-0.88</strong> and <strong>-0.92</strong>, respectively, because their Quality and Low Volatility scores are strong.</li>
+<li>JPM and PG rely heavily on Value and Low Volatility while receiving little support from Momentum or Quality.</li>
+</ul>
+<h2>Selected names</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Rank</th>
+<th style="text-align: left;">Ticker</th>
+<th style="text-align: right;">Value</th>
+<th style="text-align: right;">Momentum</th>
+<th style="text-align: right;">Quality</th>
+<th style="text-align: right;">Low Vol</th>
+<th style="text-align: right;">Composite</th>
+<th style="text-align: right;">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">AAPL</td>
+<td style="text-align: right;">-0.25</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.44</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">JNJ</td>
+<td style="text-align: right;">0.40</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">-0.08</td>
+<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">0.38</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">KO</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">-0.38</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">GOOG</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">0.04</td>
+<td style="text-align: right;">0.26</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">MS</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">-0.33</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">MA</td>
+<td style="text-align: right;">-0.04</td>
+<td style="text-align: right;">-0.88</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.79</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">MRK</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">-0.25</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">HD</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">-0.92</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">JPM</td>
+<td style="text-align: right;">0.88</td>
+<td style="text-align: right;">-0.50</td>
+<td style="text-align: right;">-0.29</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">PG</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">-0.79</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.83</td>
+<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Risk interpretation</h2>
+<p>Because the model has no sector or industry constraints, the top ten can contain unintended concentration. The equal-weight approach also gives the tenth-ranked name the same capital weight as the first-ranked name. These are deliberate simplifications for transparency, not claims of optimal portfolio construction.</p>
+<hr>
+  </main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "report_templates_directory": "data/offline_ai/report_templates",
+  "report_template_count": 10,
+  "stock_explanations_directory": "data/offline_ai/stock_explanations",
+  "stock_count": 10,
+  "explanations_per_stock": 5,
+  "total_stock_explanations": 50,
+  "generated_reports_directory": "reports",
+  "model_context": "data/offline_ai/model_context.json",
+  "top10_results": "data/offline_ai/top10_model_results.csv",
+  "tickers": [
+    "AAPL",
+    "JNJ",
+    "KO",
+    "GOOG",
+    "MS",
+    "MA",
+    "MRK",
+    "HD",
+    "JPM",
+    "PG"
+  ]
+}

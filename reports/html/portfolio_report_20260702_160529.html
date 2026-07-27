@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="source-markdown" content="portfolio_report_20260702_160529.md">
+  <meta name="source-md-sha256" content="2d791f87a3383568c40ddd3d723e688e9aca02c75f8ae2605af12db9efef0f77">
+  <title>Portfolio Factor Report</title>
+  <!-- source-markdown: portfolio_report_20260702_160529.md -->
+  <!-- source-md-sha256: 2d791f87a3383568c40ddd3d723e688e9aca02c75f8ae2605af12db9efef0f77 -->
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page-bg: #f3f5f7;
+      --card-bg: #ffffff;
+      --text: #17212b;
+      --muted: #5d6873;
+      --border: #d9dfe5;
+      --header-bg: #edf1f4;
+      --stripe-bg: #f8fafb;
+      --accent: #234a6f;
+      --shadow: 0 14px 38px rgba(25, 42, 58, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page-bg: #11161c;
+        --card-bg: #1b222a;
+        --text: #eef2f5;
+        --muted: #b5bec7;
+        --border: #39434d;
+        --header-bg: #27313b;
+        --stripe-bg: #202933;
+        --accent: #86b5dd;
+        --shadow: 0 14px 38px rgba(0, 0, 0, 0.30);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 42px 20px;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+    }
+    .report-card {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 62px);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    h1, h2, h3 {
+      color: var(--text);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+    h1 {
+      margin: 0 0 1.35rem;
+      padding-bottom: 1rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      border-bottom: 3px solid var(--accent);
+    }
+    h2 {
+      margin: 2.25rem 0 0.85rem;
+      font-size: clamp(1.35rem, 3vw, 1.7rem);
+    }
+    h3 { margin-top: 1.75rem; font-size: 1.16rem; }
+    p, li { max-width: 78ch; }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    hr {
+      margin: 2.4rem 0;
+      border: 0;
+      border-top: 1px solid var(--border);
+    }
+    .table-scroll {
+      width: 100%;
+      margin: 1.25rem 0 1.75rem;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+    table {
+      width: 100%;
+      min-width: 690px;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      padding: 0.72rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      white-space: nowrap;
+    }
+    th {
+      background: var(--header-bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    th:nth-child(2), td:nth-child(2) { text-align: left; }
+    tbody tr:nth-child(even) { background: var(--stripe-bg); }
+    tbody tr:last-child td { border-bottom: 0; }
+    em { color: var(--muted); }
+    @media (max-width: 640px) {
+      body { padding: 14px 8px; font-size: 15px; }
+      .report-card { padding: 24px 18px; border-radius: 10px; }
+    }
+    @media print {
+      :root { --page-bg: #fff; --card-bg: #fff; --text: #000; }
+      body { padding: 0; background: #fff; }
+      .report-card {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+      .table-scroll { overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <main class="report-card">
+<h1>Portfolio Factor Report — Methodology and Results Review</h1>
+<h2>Model specification</h2>
+<ul>
+<li><strong>Universe:</strong> 49 eligible companies after the demo exclusion</li>
+<li><strong>Selection date:</strong> 2026-06-30</li>
+<li><strong>Value:</strong> inverse positive P/E</li>
+<li><strong>Momentum:</strong> adjusted-price return from approximately t-252 to t-21</li>
+<li><strong>Quality:</strong> winsorized TTM ROE</li>
+<li><strong>Low Volatility:</strong> annualized standard deviation of daily adjusted returns</li>
+<li><strong>Combination:</strong> 25% per normalized factor</li>
+<li><strong>Selection:</strong> top 10</li>
+<li><strong>Weighting:</strong> 10% per selected stock</li>
+</ul>
+<h2>Results</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Rank</th>
+<th style="text-align: left;">Ticker</th>
+<th style="text-align: right;">Value</th>
+<th style="text-align: right;">Momentum</th>
+<th style="text-align: right;">Quality</th>
+<th style="text-align: right;">Low Vol</th>
+<th style="text-align: right;">Composite</th>
+<th style="text-align: right;">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">AAPL</td>
+<td style="text-align: right;">-0.25</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.44</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">JNJ</td>
+<td style="text-align: right;">0.40</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">-0.08</td>
+<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">0.38</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">KO</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">-0.38</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">GOOG</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">0.04</td>
+<td style="text-align: right;">0.26</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">MS</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">-0.33</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">MA</td>
+<td style="text-align: right;">-0.04</td>
+<td style="text-align: right;">-0.88</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.79</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">MRK</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">-0.25</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">HD</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">-0.92</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">JPM</td>
+<td style="text-align: right;">0.88</td>
+<td style="text-align: right;">-0.50</td>
+<td style="text-align: right;">-0.29</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">PG</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">-0.79</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.83</td>
+<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Result interpretation</h2>
+<p>The top-ranked stock, AAPL, is driven by very strong Quality and positive Momentum. JNJ and KO are more defensive. GOOG contributes the strongest Momentum profile. MS, JPM, and PG are more Value-oriented. MA and HD demonstrate how strong Quality and Low Volatility can offset weak Momentum.</p>
+<h2>Data and modeling caveats</h2>
+<p>P/E and ROE observation dates can differ across companies because reporting periods differ. Quality is winsorized to reduce the influence of extreme ROE values. Missing Value or Quality data would receive a neutral normalized score, although the selected ten shown here all have completed factor outputs.</p>
+<p>The methodology is deliberately simpler than a production multi-factor index and should not be described as an official replication.</p>
+<hr>
+  </main>
+</body>
+</html>

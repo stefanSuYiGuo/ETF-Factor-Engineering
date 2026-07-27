@@ -1,0 +1,111 @@
+scenario_name,formation_date,previous_formation_date,ticker,company_name,previous_weight,new_weight,weight_change,action,assumed_aum,trade_notional
+Custom Factor Scenario,2024-09-30,2024-06-30,AAPL,Apple,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,AMAT,Applied Materials,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,BRK-B,Berkshire Hathaway,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,CAT,Caterpillar,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,COST,Costco,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,IBM,IBM,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,MA,Mastercard,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,META,Meta Platforms (Facebook),0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,MSFT,Microsoft,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-09-30,2024-06-30,NVDA,NVIDIA,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-09-30,2024-06-30,RTX,RTX,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,AAPL,Apple,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,BRK-B,Berkshire Hathaway,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-12-31,2024-09-30,CAT,Caterpillar,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,COST,Costco,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,GOOG,Alphabet (Google),0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,HD,Home Depot,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-12-31,2024-09-30,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-12-31,2024-09-30,MA,Mastercard,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,META,Meta Platforms (Facebook),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-12-31,2024-09-30,MSFT,Microsoft,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,NVDA,NVIDIA,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2024-12-31,2024-09-30,PG,Procter & Gamble,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,RTX,RTX,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2024-12-31,2024-09-30,WMT,Walmart,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,AAPL,Apple,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,BRK-B,Berkshire Hathaway,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-03-31,2024-12-31,CAT,Caterpillar,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,COST,Costco,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,GOOG,Alphabet (Google),0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,GS,Goldman Sachs,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,HD,Home Depot,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,JNJ,Johnson & Johnson,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-03-31,2024-12-31,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-03-31,2024-12-31,MA,Mastercard,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-03-31,2024-12-31,META,Meta Platforms (Facebook),0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,NVDA,NVIDIA,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,PG,Procter & Gamble,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-03-31,2024-12-31,WMT,Walmart,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,AAPL,Apple,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,BRK-B,Berkshire Hathaway,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,COST,Costco,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,CSCO,Cisco,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,GS,Goldman Sachs,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,HD,Home Depot,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,JNJ,Johnson & Johnson,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,MA,Mastercard,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-06-30,2025-03-31,MSFT,Microsoft,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,PG,Procter & Gamble,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-06-30,2025-03-31,WMT,Walmart,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-09-30,2025-06-30,BRK-B,Berkshire Hathaway,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,CSCO,Cisco,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,HD,Home Depot,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,JNJ,Johnson & Johnson,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,MA,Mastercard,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,MSFT,Microsoft,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-09-30,2025-06-30,PG,Procter & Gamble,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-09-30,2025-06-30,WFC,Wells Fargo,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,BRK-B,Berkshire Hathaway,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,CAT,Caterpillar,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,CSCO,Cisco,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,GE,General Electric,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-12-31,2025-09-30,HD,Home Depot,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,IBM,IBM,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,JNJ,Johnson & Johnson,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-12-31,2025-09-30,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-12-31,2025-09-30,KLAC,KLA,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-12-31,2025-09-30,LRCX,Lam Research,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,MA,Mastercard,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2025-12-31,2025-09-30,MSFT,Microsoft,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2025-12-31,2025-09-30,WFC,Wells Fargo,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,AAPL,Apple,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,CAT,Caterpillar,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,GE,General Electric,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,GEV,GE Vernova,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-03-31,2025-12-31,HD,Home Depot,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,IBM,IBM,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,JNJ,Johnson & Johnson,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-03-31,2025-12-31,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-03-31,2025-12-31,KLAC,KLA,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-03-31,2025-12-31,LRCX,Lam Research,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,MSFT,Microsoft,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-03-31,2025-12-31,MU,Micron Technology,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-03-31,2025-12-31,NVDA,NVIDIA,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-06-30,2026-03-31,AAPL,Apple,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,AMZN,Amazon,0.0,0.1,0.1,Buy,100000000.0,10000000.0
+Custom Factor Scenario,2026-06-30,2026-03-31,GEV,GE Vernova,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,GOOG,Alphabet (Google),0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,HD,Home Depot,0.1,0.0,-0.1,Sell,100000000.0,-10000000.0
+Custom Factor Scenario,2026-06-30,2026-03-31,JNJ,Johnson & Johnson,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,JPM,JPMorgan Chase,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,KO,Coca-Cola,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,MSFT,Microsoft,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,MU,Micron Technology,0.1,0.1,0.0,Hold,100000000.0,0.0
+Custom Factor Scenario,2026-06-30,2026-03-31,NVDA,NVIDIA,0.1,0.1,0.0,Hold,100000000.0,0.0

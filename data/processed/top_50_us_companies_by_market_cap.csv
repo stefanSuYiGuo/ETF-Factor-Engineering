@@ -1,0 +1,51 @@
+universe_rank,company_name,ticker,market_cap,country,source_rank
+1,NVIDIA,NVDA,4785584996352,United States,1
+2,Alphabet (Google),GOOG,4367179055104,United States,2
+3,Apple,AAPL,4323663937536,United States,3
+4,Microsoft,MSFT,2854599000064,United States,4
+5,Amazon,AMZN,2599993475072,United States,5
+6,SpaceX,SPCX,2075461287936,United States,7
+7,Broadcom,AVGO,1757164732416,United States,8
+8,Tesla,TSLA,1597309321216,United States,10
+9,Meta Platforms (Facebook),META,1555824902144,United States,11
+10,Micron Technology,MU,1165850050560,United States,13
+11,Berkshire Hathaway,BRK-B,1077866070016,United States,14
+12,Eli Lilly,LLY,1062723846144,United States,15
+13,JPMorgan Chase,JPM,895144361984,United States,17
+14,AMD,AMD,881959239680,United States,18
+15,Walmart,WMT,865998143488,United States,19
+16,Visa,V,667664187392,United States,21
+17,Intel,INTC,638402494464,United States,22
+18,Johnson & Johnson,JNJ,611384950784,United States,23
+19,Exxon Mobil,XOM,564873396224,United States,24
+20,Applied Materials,AMAT,516796121088,United States,25
+21,Lam Research,LRCX,489298427904,United States,27
+22,Mastercard,MA,461619560448,United States,28
+23,Cisco,CSCO,461187284992,United States,29
+24,Caterpillar,CAT,456635482112,United States,30
+25,AbbVie,ABBV,443571011584,United States,31
+26,Bank of America,BAC,414157045760,United States,32
+27,Oracle,ORCL,410467106816,United States,33
+28,Costco,COST,410071564288,United States,34
+29,General Electric,GE,391748419584,United States,35
+30,UnitedHealth,UNH,387359899648,United States,36
+31,Home Depot,HD,349828415488,United States,39
+32,Coca-Cola,KO,349748789248,United States,40
+33,KLA,KLAC,347717402624,United States,41
+34,Procter & Gamble,PG,343305355264,United States,42
+35,Morgan Stanley,MS,334163574784,United States,44
+36,Chevron,CVX,329987817472,United States,45
+37,Netflix,NFLX,312399167488,United States,47
+38,Merck,MRK,309641904128,United States,48
+39,GE Vernova,GEV,304822517760,United States,50
+40,Palantir,PLTR,301414055936,United States,51
+41,Sandisk,SNDK,300950978560,United States,52
+42,Goldman Sachs,GS,300792512512,United States,53
+43,Palo Alto Networks,PANW,286912610304,United States,57
+44,Philip Morris International,PM,276940324864,United States,59
+45,Dell,DELL,274772049920,United States,60
+46,Texas Instruments,TXN,271580790784,United States,62
+47,IBM,IBM,269042171904,United States,63
+48,Wells Fargo,WFC,262992691200,United States,66
+49,RTX,RTX,258266939392,United States,68
+50,Citigroup,C,239002501120,United States,71

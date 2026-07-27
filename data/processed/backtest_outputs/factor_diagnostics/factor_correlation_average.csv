@@ -1,0 +1,26 @@
+factor_1,factor_2,average_correlation
+Leverage Risk,Leverage Risk,1.0
+Leverage Risk,Low Volatility,-0.2100101237327016
+Leverage Risk,Momentum,-0.019270011766457196
+Leverage Risk,Quality,-0.11196020011552789
+Leverage Risk,Value,-0.24410863985632048
+Low Volatility,Leverage Risk,-0.2100101237327016
+Low Volatility,Low Volatility,1.0
+Low Volatility,Momentum,-0.29312612618281975
+Low Volatility,Quality,0.1203441634788131
+Low Volatility,Value,0.35602036975080914
+Momentum,Leverage Risk,-0.019270011766457196
+Momentum,Low Volatility,-0.29312612618281975
+Momentum,Momentum,1.0
+Momentum,Quality,-0.06754861501830454
+Momentum,Value,-0.20749674494698875
+Quality,Leverage Risk,-0.11196020011552789
+Quality,Low Volatility,0.1203441634788131
+Quality,Momentum,-0.06754861501830454
+Quality,Quality,1.0
+Quality,Value,-0.06354594792836174
+Value,Leverage Risk,-0.24410863985632048
+Value,Low Volatility,0.35602036975080914
+Value,Momentum,-0.20749674494698875
+Value,Quality,-0.06354594792836174
+Value,Value,1.0
